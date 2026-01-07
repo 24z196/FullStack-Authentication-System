@@ -1,0 +1,30 @@
+# ========================
+# Backend (Java / Maven)
+# ========================
+Backend/target/
+*.class
+*.log
+
+# ========================
+# Frontend (Node / Vite)
+# ========================
+FrontEnd/node_modules/
+FrontEnd/dist/
+npm-debug.log*
+yarn-error.log*
+
+# ========================
+# Environment Files
+# ========================
+.env
+.env.local
+application-local.yml
+
+# ========================
+# IDE / OS
+# ========================
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
